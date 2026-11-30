@@ -1,21 +1,27 @@
 ﻿# CPP Problem Solving
 
-A collection of C++ solutions and practice exercises for programming problems.
+A collection of C++ solutions and practical exercises focused on problem-solving and competitive programming.
 
 ## Topics
 
 - Codeforces Problems
-- Problem Solving
 - Arrays and Strings
 - Mathematics
 - Recursion
 - Basic Algorithms
-- OOP Exercises
+- Object-Oriented Programming (OOP)
+
+## Goals
+
+- Improve problem-solving and logical thinking skills.
+- Practice implementing solutions using C++.
+- Strengthen understanding of programming fundamentals.
+- Track progress through practical exercises and challenges.
 
 ## Language
 
-C++
+- C++
 
-## Purpose
+---
 
-This repository documents my problem-solving journey and practical C++ solutions.
+This repository is part of my continuous learning journey in C++ and competitive programming.
